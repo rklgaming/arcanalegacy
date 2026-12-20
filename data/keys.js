@@ -15,8 +15,9 @@ window.GUIDE_KEYS = [
   { ids: ["o"], label: "O", t: "Owl post", s: "Write to any student, read your letters", group: "This school", ours: true },
   { ids: ["n"], label: "N", t: "Side jobs", s: "At the water: cast and reel in. Elsewhere: the job board", group: "This school", ours: true },
   { ids: ["h"], label: "H", t: "Sit down or stand up", s: "Near a chair, a bench or a bed", group: "This school", ours: true },
-  { ids: ["y"], label: "Y (hold)", t: "Emote wheel", s: "Hold it, point at an emote, let go", group: "This school", ours: true },
+  { ids: ["y"], label: "Y (hold)", t: "Emote wheel", s: "Every emote: scroll for more pages, let go on one to play it", group: "This school", ours: true },
   { ids: ["x"], label: "X", t: "Stop an emote", s: "Only while one plays; the rest of the time X is Ancient magic", group: "This school", ours: true },
+  { ids: ["p"], label: "P", t: "Duels and arena", s: "Challenge players, queue for the arena, rankings", group: "This school", ours: true },
   { ids: ["lalt"], label: "Alt (hold)", t: "Use the quest list with the mouse", s: "Hold it, click a tab, a quest or the fold button; let go to play", group: "This school", ours: true },
 
   { ids: ["1", "2", "3", "4"], label: "1 to 4", t: "Cast a spell of your bar", group: "Wand and spells" },
@@ -37,7 +38,7 @@ window.GUIDE_KEYS = [
   { ids: ["c"], label: "C", t: "Slow walk on or off", group: "On your feet" },
   { ids: ["space"], label: "Space", t: "Jump", group: "On your feet" },
   { ids: ["f"], label: "F", t: "Use, open, talk", s: "Doors, people, cauldrons, kitchens and workbenches", group: "On your feet" },
-  { ids: ["tab"], label: "Tab (hold)", t: "Tools and potions", s: "Your broom and your mounts too", group: "On your feet" },
+  { ids: ["tab"], label: "Tab (hold)", t: "Tools wheel", s: "Broom, mount, potions, food; let go to use, tap to keep it open", group: "This school", ours: true },
   { ids: ["k"], label: "K", t: "Photo mode", group: "On your feet" },
 
   { ids: ["b"], label: "B", t: "Get off your broom or mount", group: "In the air" },
