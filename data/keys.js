@@ -15,6 +15,8 @@ window.GUIDE_KEYS = [
   { ids: ["n"], label: "N", t: "Side jobs", s: "At the water: cast and reel in. Elsewhere: the job board", group: "This school", ours: true },
   { ids: ["h"], label: "H", t: "Sit down or stand up", s: "Near a chair, a bench or a bed", group: "This school", ours: true },
   { ids: ["y"], label: "Y (hold)", t: "Emote wheel", s: "Hold it, point at an emote, let go", group: "This school", ours: true },
+  { ids: ["x"], label: "X", t: "Stop an emote", s: "Only while one plays; the rest of the time X is Ancient magic", group: "This school", ours: true },
+  { ids: ["lalt"], label: "Alt (hold)", t: "Use the quest list with the mouse", s: "Hold it, click a tab, a quest or the fold button; let go to play", group: "This school", ours: true },
 
   { ids: ["1", "2", "3", "4"], label: "1 to 4", t: "Cast a spell of your bar", group: "Wand and spells" },
   { ids: ["5"], label: "5", t: "Cast the fifth spell of your bar", group: "Wand and spells", ours: true },
