@@ -7,6 +7,7 @@ window.GUIDE_KEYS = [
   { ids: ["t"], label: "T", t: "Spells", s: "Choose which spells stand on your bar", group: "This school", ours: true },
   { ids: ["6", "7", "8", "9", "0"], label: "6 to 0", t: "Quick slots", s: "Use what lies in them (fill them in F2)", group: "This school", ours: true },
   { ids: ["f5"], label: "F5", t: "Voice settings", s: "Your microphone and the people near you", group: "This school", ours: true },
+  { ids: ["f6"], label: "F6", t: "Job board", s: "Side jobs from anywhere; press again to close", group: "This school", ours: true },
   { ids: ["rctrl"], label: "Right Ctrl", t: "Whisper, talk or shout", s: "Each press changes how far your voice goes", group: "This school", ours: true },
   { ids: ["capslock", "mouse4"], label: "Caps Lock or Mouse 4", t: "Hold and say a spell", s: "Say the incantation out loud and your wand casts it", group: "This school", ours: true },
   { ids: ["enter"], label: "Enter", t: "Chat", s: "Tabs: all, nearby, house, out of character", group: "This school", ours: true },

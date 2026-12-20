@@ -58,7 +58,7 @@ window.GUIDE = {
     { c: "/sit", t: "Sit down (also H)", s: "/stand gets up; /wheel opens the emote wheel", cat: "Friends" },
 
     { c: "/eat", t: "A free meal in the Great Hall", s: "Once every 3 minutes", cat: "Daily life" },
-    { c: "/jobs", t: "The job board (also N)", s: "Also /sidejobs", cat: "Daily life" },
+    { c: "/jobs", t: "The job board (also F6)", s: "Also /sidejobs", cat: "Daily life" },
     { c: "/fish", t: "Start fishing", s: "/fish stop ends it", cat: "Daily life" },
 
     { c: "/broom", t: "Get on your broom", s: "After your flying lesson", cat: "Travel" },
@@ -115,7 +115,7 @@ window.GUIDE = {
       groups: [{ cards: [
         { title: "Food and drink", icon: "a_food", body: "Hunger empties in about two hours, thirst in an hour and a half. When either runs out, your mana comes back at half speed and your health slowly drops, but never below 40%.\n\n- A **free meal** in the Great Hall: sit down at a house table, or {/eat} (every 3 minutes)\n- When you are full, food and drink stay in your bag\n- Food and drink at the **Three Broomsticks** and the **Hog's Head** stall, 2 to 13 Galleons\n- Keep some in your quick slots [6] to [0]" },
         { title: "Your things", icon: "a_cloak", body: "[F2] opens your inventory: items, gear and mounts. Fill the quick slots there.\n\nEverything you carry has a **weight**. You can carry 60 to start, and 2 more for every point of Endurance. When your bag is full, new things are refused until you sell or drop some. Galleons, your gear, brooms and mounts weigh nothing.\n\nTo give something to a player within 5 m, choose it and press **Give**. Your clothes are in {/wardrobe}." },
-        { title: "Side jobs", icon: "i_tool", body: "Earn Galleons and experience. Press [N] or type {/jobs}.\n\n- **Fishing**: buy a rod (30 G), stand at the water, press [N] to cast and strike with [Space]. Ten kinds of fish, worth 2 to 90 G.\n- **Herbs**: eight kinds, worth 3 to 9 G. They grow back after 10 minutes.\n- **Parcels**: carry them on foot, 10 G plus 6 G for every 100 m." },
+        { title: "Side jobs", icon: "i_tool", body: "Earn Galleons and experience. Press [F6] or type {/jobs} for the job board; at the water, [N] fishes.\n\n- **Fishing**: buy a rod (30 G), stand at the water, press [N] to cast and strike with [Space]. Ten kinds of fish, worth 2 to 90 G.\n- **Herbs**: eight kinds, worth 3 to 9 G. They grow back after 10 minutes.\n- **Parcels**: carry them on foot, 10 G plus 6 G for every 100 m." },
         { title: "Crafting", icon: "a_drink", body: "Twenty recipes at a **cauldron**, a **kitchen** or a **workbench**: walk up and press [F]. You can make up to ten at once. Some recipe books cost Galleons. Nothing is used up until it is finished." },
         { title: "Trading", icon: "a_groups", body: "Type {/trade} and a name, within 5 m. Both put in items and Galleons, press **Ready**, then **Confirm**. Walking further than 8 m away ends it.\n\nWands, owls, school books, quest items and clothes cannot be traded." },
         { title: "Owl post", icon: "g_owl", body: "Press [O] or type {/owl}. Write to any student, even one who is not online.\n\nYou need an owl to send letters (30 to 80 Galleons). A letter arrives in 15 to 45 seconds and can carry one food, drink or potion as a gift. Owl treats (3 G) speed up your next three." },
