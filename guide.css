@@ -15,8 +15,19 @@ button,input,select{font:inherit;color:inherit}button{cursor:pointer}
 ::selection{background:rgba(201,168,106,.35)}
 
 /* header */
-#top{text-align:center;padding:2.2rem 1rem 1.4rem}
-#top .crest{width:min(26rem,80vw);display:block;margin:0 auto -.6rem;filter:drop-shadow(0 0 1.2rem rgba(0,0,0,.8))}
+#top{position:relative;text-align:center;padding:1.2rem 1rem 1.4rem;background:linear-gradient(to bottom,rgba(5,7,11,0) 55%,var(--bg,#05070b) 100%),url(img/scene.webp) center 30%/cover no-repeat}
+/* the logo (the owner's own art, 12-21): the orb breathes, a gold shine runs over the letters, stars twinkle */
+#top .logo{position:relative;width:min(21rem,78vw);margin:0 auto .2rem;filter:drop-shadow(0 .4rem 1.2rem rgba(0,0,0,.85))}
+#top .logo img{display:block;width:100%;height:auto}
+#top .logo .orb{position:absolute;left:50.8%;top:44.8%;width:32%;aspect-ratio:1;transform:translate(-50%,-50%);border-radius:50%;background:radial-gradient(circle,rgba(220,228,255,.82) 0,rgba(168,144,255,.44) 42%,rgba(168,144,255,0) 70%);opacity:.16;animation:orb 4.4s ease-in-out infinite alternate;pointer-events:none}
+#top .logo .shine{position:absolute;inset:0;background:linear-gradient(105deg,transparent 38%,rgba(255,241,200,.55) 46%,#fff 50%,rgba(255,241,200,.55) 54%,transparent 62%) no-repeat;background-size:260% 100%;background-position:160% 0;-webkit-mask:url(img/logo_mask.png) center/100% 100% no-repeat;mask:url(img/logo_mask.png) center/100% 100% no-repeat;animation:shine 6s ease-in-out infinite;pointer-events:none}
+#top .sky{position:absolute;inset:0;overflow:hidden;pointer-events:none}
+#top .sky i{position:absolute;width:1.4rem;height:1.4rem;background:url(img/sparkle.webp) center/contain no-repeat;opacity:0;animation:twinkle var(--d,3.6s) ease-in-out var(--o,0s) infinite}
+@keyframes orb{to{opacity:.76}}
+@keyframes shine{0%{background-position:160% 0}28%,100%{background-position:-60% 0}}
+@keyframes twinkle{0%,100%{opacity:0;transform:scale(.5)}50%{opacity:1;transform:scale(1)}}
+@media (prefers-reduced-motion:reduce){#top .logo .orb,#top .logo .shine,#top .sky i{animation:none}}
+.vh{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 #top h1{font-size:clamp(2rem,5vw,3.4rem);font-weight:700;color:var(--gold2);text-transform:uppercase;letter-spacing:.12em;text-shadow:0 0 1.6rem rgba(201,168,106,.35),0 .15rem .3rem #000}
 #top .sub{margin:.1rem 0 1.2rem;font:600 1rem Cinzel,serif;letter-spacing:.3em;text-transform:uppercase;color:var(--dim)}
 .search{position:relative;display:block;max-width:36rem;margin:0 auto}
