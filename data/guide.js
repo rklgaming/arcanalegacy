@@ -14,7 +14,7 @@ window.GUIDE = {
     "Buy your wand (25 Galleons). Without one you cannot learn a spell. {/handbook} tells you where to shop.",
     "Learn your first spells from a professor ({/learn} when they offer a lesson) or from a first-year textbook.",
     "Press [T] and put your spells on your bar.",
-    "Eat in the Great Hall: sit down at your house table, or type {/eat}.",
+    "Eat in the Great Hall: sit down at your house table and choose Eat or Drink, or type {/eat}.",
     "Take a flying lesson before you ride a broom. {/flying} lists who teaches it.",
     "Look at today's classes with {/classes} or the Classes tab of [F3].",
     "Open [F1] and spend your stat points.",
@@ -32,12 +32,13 @@ window.GUIDE = {
     { c: "/classes", t: "What is on now, and the next class", cat: "School" },
     { c: "/sorting", t: "Meet the Sorting Hat", s: "Only while you have no house", cat: "School" },
     { c: "/learn", t: "Take the lesson a professor offers you", s: "Within 30 m of the professor; new students need a wand", cat: "School" },
-    { c: "/quests", t: "Your quests", cat: "School" },
+    { c: "/quests", t: "Your quests (also in F1)", s: "Pick one and press Show me the way", cat: "School" },
     { c: "/professors", t: "Who teaches what", s: "/flying lists the flying teachers, /classrooms the classrooms", cat: "School" },
     { c: "/points", t: "The House Cup", s: "/points history, /house and a house name", cat: "School" },
     { c: "/wardrobe", t: "Your clothes", s: "Also /outfit", cat: "School" },
 
     { c: "/spelltree", t: "Your spells and the spell tree", s: "Also /spells, /magic", cat: "Magic" },
+    { c: "/wand", t: "Your wands and how worn they are", s: "The Blacksmith mends them", cat: "Magic" },
     { c: "/apparate", t: "Apparate where you are looking", s: "Once you have learned it; 20 mana, every 10 seconds", cat: "Magic" },
 
     { c: "/w", args: "text", t: "Whisper, 4 m", s: "Also /whisper", cat: "Chat" },
@@ -49,7 +50,7 @@ window.GUIDE = {
     { c: "/voice", t: "Voice settings (also F5)", s: "/voice whisper, talk or shout; /voice party, house or all", cat: "Chat" },
 
     { c: "/party", t: "Your party", cat: "Friends" },
-    { c: "/invite", args: "name", t: "Invite someone to your party", s: "Up to 6; the invitation lasts 60 s", cat: "Friends" },
+    { c: "/invite", args: "name", t: "Invite someone to your party", s: "Up to 10; the invitation lasts 60 s", cat: "Friends" },
     { c: "/accept", t: "Join the party you were invited to", s: "/decline says no, /leave leaves", cat: "Friends" },
     { c: "/p", args: "text", t: "Party chat", cat: "Friends" },
     { c: "/trade", args: "name", t: "Trade with someone within 5 m", s: "/trade alone lists who is near; accept, decline, cancel", cat: "Friends" },
@@ -64,7 +65,7 @@ window.GUIDE = {
 
     { c: "/broom", t: "Get on your broom", s: "After your flying lesson", cat: "Travel" },
     { c: "/mount", t: "Get on your mount", cat: "Travel" },
-    { c: "/arena", t: "Go to the Arcana Arena", s: "Every 20 s; not during a match or race", cat: "Travel" },
+    { c: "/arena", t: "Go to the Arcana Arena", s: "Every 20 s; not in a match, race or fight, nor in an open PvP area", cat: "Travel" },
 
     { c: "/duels", t: "The Duel page (also P)", s: "Duels, the arena queue and rankings", cat: "Games" },
     { c: "/duel", args: "name", t: "Challenge someone to a duel", s: "accept, decline, forfeit, rank, top, history", cat: "Games" },
@@ -96,16 +97,18 @@ window.GUIDE = {
 
     { id: "school", name: "School", title: "School life", icon: "a_crown", intro: "Houses, school years, levels and the timetable.",
       groups: [{ cards: [
-        { title: "The four houses", icon: "a_crown", wide: true, widget: "houses", after: "The Sorting Hat chooses your house when you arrive, and it listens to your wish. Houses earn points in House Wars and from staff. See the House Cup with {/points}." },
+        { title: "The four houses", icon: "a_crown", wide: true, widget: "houses", after: "The Sorting Hat chooses your house when you arrive: it asks you five questions and keeps the houses even. You join the house with the fewest students, and your answers decide between houses that are tied. Houses earn points in House Wars and from staff. See the House Cup with {/points}." },
         { title: "Classes now", icon: "a_book", wide: true, widget: "clock", after: "Class and meal times are announced in the game too. Type {/classes} for the same at any time." },
         { title: "How school time runs", icon: "s_speed", widget: "clockfacts" },
         { title: "School years and levels", icon: "a_heart", wide: true, widget: "years", body: "Levels go from 1 to 99, and each school year has its own levels. When you reach the top level of your year, the experience you keep earning is saved, and you move up a year by yourself after a day." },
-        { title: "Earning experience", icon: "l_fast", body: "- Beating monsters and dark wizards\n- Quests: {/quests}\n- Crafting potions and food\n- Side jobs: fishing, herbs and parcels\n\nEach level gives **2 stat points** for Vitality, Recovery, Endurance, Wisdom, Meditation, Haste, Power, Protection and Flying. Spend them in [F1]. To take them back you need a **Draught of Unlearning**, which only staff give. **Endurance** also lets you carry more. Stats do not count in duels, House Wars, matches and races." }
+        { title: "Earning experience", icon: "l_fast", body: "- Beating monsters and dark wizards\n- Quests: {/quests}\n- Crafting potions and food\n- Side jobs: fishing, herbs and parcels\n\nEach level gives **2 stat points** for Vitality, Recovery, Endurance, Wisdom, Meditation, Haste, Power, Protection and Flying. Spend them in [F1]. To take them back you need a **Draught of Unlearning**, which only staff give. **Endurance** also lets you carry more. Stats do not count in duels, House Wars, matches and races." },
+        { title: "Quests", icon: "g_quest", body: "Open your quests with {/quests} or in [F1], under Quests. Pick one: the **Next** box says the step to do now, where it is and how far away.\n\nPress **Show me the way** and follow the gold trail and the marker on your screen. **Hide from screen** takes them away again." }
       ] }] },
 
     { id: "magic", name: "Magic", title: "Wand and spells", icon: "a_wand", intro: "New students start with no spells at all. Here is how you learn them and use them.",
       groups: [{ cards: [
         { title: "Learning spells", icon: "a_book", body: "You need a **wand** first (25 Galleons). Then:\n\n- **Professors** teach every spell in class: type {/learn} when they offer you a lesson.\n- **First-year textbooks** teach the first spells and are never used up.\n\nEvery spell needs a school year and sometimes other spells first. Dark curses are not taught." },
+        { title: "Wand wear and the Blacksmith", icon: "a_wand", body: "Every cast wears your wand a little. A wand has **500 points**: a spell takes 1, a simple cast a quarter, Avada Kedavra 5, Crucio and Imperio 4. You get a warning at 25% and at 10%.\n\nA **broken** wand cannot cast. Your next wand in the bag takes over, so a spare one helps. {/wand} shows how your wands are.\n\nThe **Blacksmith** beside the Hogsmeade road mends wands for 2 to 30 Galleons; a broken wand costs 20.\n\nThe game's waits between spells are switched off here, except for Avada Kedavra, Crucio and Imperio, and during fights: duels, the arena, open PvP, matches and races." },
         { title: "Your spell bar", icon: "a_wand", body: "Press [T] to choose your spells. Cast them with [1] to [4], and the fifth with [5]. The mouse wheel shows the next set.\n\n[Left mouse] is the basic cast, [Right mouse] aims, [Q] is Protego (hold it for Stupefy)." },
         { title: "Getting better", icon: "l_fast", body: "Every spell grows to **level 5**. Practice fills its meter: each cast and each hit counts, and a professor's lesson counts most (about once a day).\n\nWhen the meter is full, upgrade the spell in your spell tree in [F1]. That takes one **spell point** and the spell's advanced book, or a **Tome of Spellcraft** from the school's Trials quests. You get a spell point for every level you gain." },
         { title: "Mana", icon: "a_drink", body: "Every spell costs mana. You have 100, plus a little more each level, and it comes back after a short rest.\n\nMana potions are sold at J. Pippin's: Small 15 G, Mana 30 G, Grand 60 G (fills it all). A Focus Potion gives 60." },
@@ -115,7 +118,7 @@ window.GUIDE = {
 
     { id: "life", name: "Daily life", title: "Daily life", icon: "a_food", intro: "Eating, money, work, crafting, trading and letters.",
       groups: [{ cards: [
-        { title: "Food and drink", icon: "a_food", body: "Hunger empties in about two hours, thirst in an hour and a half. When either runs out, your mana comes back at half speed and your health slowly drops, but never below 40%.\n\n- A **free meal** in the Great Hall: sit down at a house table, or {/eat} (every 3 minutes)\n- When you are full, food and drink stay in your bag\n- Food and drink at the **Three Broomsticks** and the **Hog's Head** stall, 2 to 13 Galleons\n- Keep some in your quick slots [6] to [0]" },
+        { title: "Food and drink", icon: "a_food", body: "Hunger empties in about two hours, thirst in an hour and a half. When either runs out, your mana comes back at half speed and your health slowly drops, but never below 40%.\n\n- A **free meal** in the Great Hall: sit down at a house table and choose **Eat**, **Drink** or **Just sit**, or type {/eat} (every 3 minutes)\n- When you are full, food and drink stay in your bag\n- Food and drink at the **Three Broomsticks** and the **Hog's Head** stall, 2 to 13 Galleons\n- Keep some in your quick slots [6] to [0]" },
         { title: "Your things", icon: "a_cloak", body: "[F2] opens your inventory: items, gear and mounts. Fill the quick slots there.\n\nEverything you carry has a **weight**. You can carry 60 to start, and 2 more for every point of Endurance. When your bag is full, new things are refused until you sell or drop some. Galleons, your gear, brooms and mounts weigh nothing.\n\nTo give something to a player within 5 m, choose it and press **Give**. Your clothes are in {/wardrobe}.\n\nThe **Owl** and **Pet** slots choose your companions: your owl sits on your shoulder and now and then flies round you, and a beast from your Nab-Sack walks behind you. {/companions} says what is out, {/companions fly} sends your owl up. They are new and not tested in game yet." },
         { title: "Side jobs", icon: "i_tool", body: "Earn Galleons and experience. Press [F6] or type {/jobs} for the job board; at the water, [N] fishes.\n\n- **Fishing**: buy a rod (30 G), stand at the water, press [N] to cast and strike with [Space]. Ten kinds of fish, worth 2 to 90 G.\n- **Herbs**: eight kinds, worth 3 to 9 G. They grow back after 10 minutes.\n- **Parcels**: carry them on foot, 10 G plus 6 G for every 100 m." },
         { title: "Crafting", icon: "a_drink", body: "Twenty recipes at a **cauldron**, a **kitchen** or a **workbench**: walk up and press [F]. You can make up to ten at once. Some recipe books cost Galleons. Nothing is used up until it is finished." },
@@ -129,7 +132,7 @@ window.GUIDE = {
         { title: "Brooms", icon: "i_mount", body: "Take a **flying lesson** first: {/flying} tells you who teaches it. Then hold [Tab] and choose your broom, or type {/broom}. [Left mouse] flies faster, [B] gets you off.\n\nBrooms cost 60, 140, 220 or 320 Galleons." },
         { title: "Mounts", icon: "i_mount", body: "Hold [Tab] and choose your mount, or type {/mount}. Your mounts are in [F2], under Mounts. [B] gets you off." },
         { title: "The map", icon: "g_map", body: "[M] opens the school's map. A gold **!** on the compass points to your quest when it is in the same area. Land you have not seen yet stays hidden until you go there. Set a waypoint on it; {/waypoint clear} removes it, and {/compass} turns the compass on or off." },
-        { title: "The Arcana Arena", icon: "a_shield", body: "Our own stone arena stands on posts over the **Black Lake**, near the boathouse. Type {/arena} to go there, or follow the Arcana Arena mark on the map. Steps lead from every gate down to the water." },
+        { title: "The Arcana Arena", icon: "a_shield", body: "Our own stone arena stands on posts over the **Black Lake**, near the boathouse. Type {/arena} to go there, or follow the Arcana Arena mark on the map. Steps lead from every gate down to the water. You cannot go there during a fight or from an open PvP area." },
         { title: "Getting hurt", icon: "a_heart", body: "If you die outside a duel, a match or a race, you wake up in the **Hospital Wing**, healed. [G] drinks a health potion before it comes to that." }
       ] }] },
 
@@ -137,7 +140,7 @@ window.GUIDE = {
       groups: [{ cards: [
         { title: "Quidditch", icon: "a_crown", body: "Type {/quidditch} to start or join a game: **Practice** (20 minutes), **Snitch Hunt** (10 minutes) or a **Full Match**, seven a side. Press [J] when Quidditch calls.\n\nIn the air: [E] take or tackle, [Q] or right mouse pass, [R] or left mouse shoot." },
         { title: "Broom races", icon: "l_fast", body: "Three tracks, alone or with up to 12 riders. {/race tracks} lists them, {/race host} and a track opens one, {/race join} joins. {/race top} shows the best times." },
-        { title: "Duels", icon: "a_wand", body: "Press [P] or type {/duels} for the Duel page: challenge players near you, queue for the **arena** (1 against 1 up to 10 against 10, teams made fair by rating, at most 5 minutes) and see the rankings.\n\n**Open PvP:** in the forests everyone may fight everyone. Hogwarts and Hogsmeade stay safe.\n\n{/duel} and a name challenges someone; they have 30 seconds to accept. Nobody dies: the loser kneels. Your rating starts at 1000, see it with {/duel rank}.\n\nA **wand clash** ({/clash} and a name, within 12 m) locks your wands: tap [E] fast to push. The loser loses a quarter of their health." },
+        { title: "Duels", icon: "a_wand", body: "Press [P] or type {/duels} for the Duel page: challenge players near you, queue for the **arena** (1 against 1 up to 10 against 10, teams made fair by rating, at most 5 minutes) and see the rankings.\n\n**Open PvP:** in the forests everyone may fight everyone. Hogwarts and Hogsmeade stay safe. Your hits only count with a working wand.\n\n{/duel} and a name challenges someone; they have 30 seconds to accept. Nobody dies: the loser kneels. Your rating starts at 1000, see it with {/duel rank}.\n\nA **wand clash** ({/clash} and a name, within 12 m) locks your wands: tap [E] fast to push. The loser loses a quarter of their health." },
         { title: "House Wars", icon: "a_shield", body: "House against house in the Arcana Arena. {/housewars host arcana} opens one, {/housewars join} joins.\n\nThe winning house gets **50 points**, every house that took part 10, up to 200 points a day. Saturday is House Wars day in the timetable." }
       ] }] },
 
@@ -155,7 +158,8 @@ window.GUIDE = {
           ["Nobody hears me", "Open the voice settings with [F5] and test your microphone there. Check you are not whispering: [Right Ctrl] changes it."],
           ["The game stutters", "Open [F3], Graphics, and choose **Performance**. Then set a frame limit your computer can hold."],
           ["A part of the screen is in the way", "Type {/ui}: move it, make it smaller or hide it."],
-          ["I cannot cast any spell", "You need a wand, and you need to have learned the spell. Check your mana, too."],
+          ["I cannot cast any spell", "You need a working wand ({/wand} shows if it broke; the Blacksmith mends it), and you need to have learned the spell. Check your mana, too."],
+          ["Where do I go for my quest?", "Open {/quests}, pick the quest and press **Show me the way**: a gold trail and a marker lead you there."],
           ["My broom does not come", "New students need a flying lesson first. {/flying} tells you who teaches it."],
           ["My health keeps dropping", "You are hungry or thirsty. Eat in the Great Hall with {/eat}."],
           ["Somebody breaks the rules", "Type {/report} and what happened. Staff will see it."]
